@@ -1,0 +1,5 @@
+```bash
+   16 git branch -M main
+   17 git remote add origin https://github.com/masterdragon88/telegram-bot.git
+   18 git push -u origin main
+   19 ```
